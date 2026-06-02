@@ -1,0 +1,15 @@
+{
+  "id": "com.codexplusplus.openrouter-model-routing",
+  "name": "OpenRouter Model Routing",
+  "version": "0.1.0",
+  "githubRepo": "b-nnett/codex-plusplus",
+  "description": "Adds DeepSeek V4 Flash through OpenRouter to the Codex model picker and routes that model to the OpenRouter provider.",
+  "author": {
+    "name": "Codex++"
+  },
+  "homepage": "https://github.com/b-nnett/codex-plusplus",
+  "tags": ["model", "openrouter", "deepseek"],
+  "scope": "both",
+  "main": "index.cjs",
+  "permissions": ["filesystem"]
+}
